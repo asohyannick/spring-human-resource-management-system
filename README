@@ -1,0 +1,106 @@
+🌍 Spring Global Human Resource Management System — Spring Boot & PostgreSQL
+
+Welcome to the Spring Global Human Resource Management System (GHRMS) — a modern, secure, and scalable HR backend solution built using Java, Spring Boot, and PostgreSQL.
+This system is designed to support global HR operations including employee lifecycle management, payroll, attendance, performance evaluations, department structures, and secure role-based access.
+
+👨‍💻 Developer Profile
+
+👋 Author: Asoh Yannick
+💼 Role: Java Backend Developer
+🧠 Expertise:
+
+Core Java • Spring Boot • Spring Data JPA
+
+Spring Security • JWT Authentication (Json Web Token)
+
+PostgreSQL • Docker • Microservices Architecture
+
+REST API Design • CI/CD • Clean Architecture
+
+“Building secure, scalable, and enterprise-grade backend systems with a passion for clean code and modern Spring technologies.”
+
+🌍 Project Overview
+
+The Global Human Resource Management System provides a complete backend foundation for managing complex HR processes across multiple regions, departments, and employee levels.
+
+It implements REST API design best practices with production-ready standards for security, documentation, modularity, and scalability.
+
+🌟 Key Business Features
+Status	HR Feature Module
+🟩 Secure Authentication & Authorization (JWT + RBAC)
+🟩 Employee Onboarding & Lifecycle Management
+🟩 Department & Organizational Structure Management
+🟩 Payroll Processing & Salary Components
+🟩 Attendance, Time Tracking & Leave Management
+🟩 Performance Evaluation & KPI Tracking
+🟩 Job Positions, Roles & Grade Levels
+🟩 HR Reporting & Workforce Analytics
+🟩 Staff Benefits, Deductions & Allowances
+🟩 Document Uploads (Contracts, Certificates, IDs)
+
+🟩 A green mark indicates the feature has been implemented and tested.
+
+⚙️ Tech Stack
+Layer	Technology
+Backend Framework	Spring Boot
+Database	PostgreSQL
+ORM / Persistence	Spring Data JPA / Hibernate
+Security Layer	Spring Security + JWT
+API Documentation	Swagger / SpringDoc OpenAPI
+Containerization	Docker / Docker Compose
+Build Tool	Maven
+Testing	JUnit • Mockito
+📘 API Endpoints Summary
+
+Below is a high-level summary of the core endpoints powering the system:
+
+Category	Description	Example Endpoint
+🟩 Auth	Register, Login, Token Refresh	/api/v1/auth/login
+🟩 Employees	Manage employee records, contracts, profiles	/api/v1/employees/{id}
+🟩 Departments	Divisions, job roles, reporting lines	/api/v1/departments
+🟩 Attendance	Clock-in/out, overtime, shift schedules	/api/v1/attendance/clock-in
+🟩 Leave	Leave requests, approvals, balances	/api/v1/leave/apply
+🟩 Payroll	Salary components, payslips, deductions	/api/v1/payroll/generate/{employeeId}
+🟩 Performance	KPI setup, reviews, scoring	/api/v1/performance/reviews
+🟩 Documents	Upload HR files like contracts & IDs	/api/v1/documents/upload
+🟩 Analytics	Workforce insights, payroll metrics	/api/v1/analytics/workforce
+🐳 Running Locally (Docker Setup)
+# Clone the repository
+git clone https://github.com/asohyannick/global-hrms
+cd global-hrms
+
+# Run using Docker
+docker-compose up --build
+
+🧩 Contribution Guide
+
+We welcome contributions to enhance this project!
+
+If you'd like to collaborate:
+
+Fork the repository
+
+Create a feature branch
+
+Write clean, well-tested code
+
+Submit a Pull Request
+
+💡 Together, we can build an enterprise-level HR platform that scales globally.
+
+📫 Contact
+
+Email: asohyannick.dev@gmail.com
+
+GitHub: https://github.com/asohyannick
+
+LinkedIn: https://linkedin.com/in/asohyannick
+
+🟩 Project Status
+
+✔ Core HR modules implemented
+✔ Authentication & security complete
+✔ Production-ready enhancements ongoing
+🚀 More features and optimizations coming soon
+
+© 2025 Asoh Yannick — Java Backend Developer
